@@ -1,0 +1,100 @@
+/* --- Style Spécifique : Ajouter un Docteur --- */
+.admin-add-section {
+    background: #f8fafc;
+    min-height: 90vh;
+    padding: 60px 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* En-tête */
+.admin-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.admin-header h1 {
+    font-size: 2.2rem;
+    color: #0f172a;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+/* Carte du Formulaire */
+.admin-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    max-width: 650px;
+    margin: 0 auto;
+    border: 1px solid #e2e8f0;
+}
+
+/* Champs du formulaire */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 0.9rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #334155;
+    background: #fdfdfd;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #00d2d3; 
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 210, 211, 0.1);
+}
+
+/* Bouton d'enregistrement */
+.btn-save {
+    background: #0f172a; 
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 700;
+    width: 100%;
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.btn-save:hover {
+    background: #00d2d3;
+    transform: translateY(-2px);
+}
+
+/* Bouton Dashboard */
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #64748b;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+}

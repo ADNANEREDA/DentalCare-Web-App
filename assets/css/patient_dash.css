@@ -1,0 +1,547 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+
+:root {
+    --p-primary: #0056b3;
+    --p-accent: #00d2d3;
+    --p-bg: #f8fafc;
+    --p-white: #ffffff;
+    --p-text: #1e293b;
+    --p-muted: #64748b;
+    --p-radius: 24px;
+    --p-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--p-bg);
+    color: var(--p-text);
+    line-height: 1.6;
+}
+
+.patient-dashboard {
+    padding: 60px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Welcome Card */
+.welcome-card {
+    background: linear-gradient(135deg, #0056b3 0%, #00d2d3 100%);
+    border-radius: var(--p-radius);
+    padding: 50px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    box-shadow: 0 20px 40px rgba(0, 86, 179, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-text {
+    z-index: 2;
+    flex: 1;
+}
+
+.welcome-text h1 { 
+    font-size: 2.2rem; 
+    font-weight: 800; 
+    margin-bottom: 10px; 
+}
+
+.welcome-text h1 span { 
+    color: #e0faff; 
+}
+
+.welcome-text p { 
+    font-size: 1.1rem; 
+    opacity: 0.9; 
+    margin-bottom: 30px; 
+    max-width: 500px; 
+}
+
+/* Bouton Nouveau RDV */
+.btn-new {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    color: var(--p-primary);
+    padding: 14px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-new:hover { 
+    transform: translateY(-3px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    background: #f8fafc;
+}
+
+/* Illustration Image */
+.welcome-img {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+.welcome-img img { 
+    width: 320px;
+    height: 200px;
+    object-fit: contain;
+    filter: drop-shadow(0 15px 25px rgba(0,0,0,0.2));
+    transition: transform 0.5s ease;
+}
+
+.welcome-card:hover .welcome-img img {
+    transform: scale(1.05) rotate(-2deg);
+}
+
+/*  Section  de Historique*/
+.history-section {
+    background: var(--p-white);
+    border-radius: var(--p-radius);
+    padding: 35px;
+    box-shadow: var(--p-shadow);
+    border: 1px solid #f1f5f9;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-header h3 { 
+    font-size: 1.4rem; 
+    font-weight: 800; 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+}
+
+.section-header h3 i { 
+    color: var(--p-accent); 
+}
+
+.count-badge { 
+    background: #f1f5f9; 
+    padding: 6px 14px; 
+    border-radius: 50px; 
+    font-size: 0.85rem; 
+    font-weight: 700; 
+    color: var(--p-muted); 
+}
+
+/*  Table Styles  */
+.table-container { 
+    overflow-x: auto; 
+}
+
+.modern-table { 
+    width: 100%; 
+    border-collapse: collapse; 
+}
+
+.modern-table th { 
+    text-align: left; 
+    padding: 15px; 
+    color: var(--p-muted); 
+    font-size: 0.8rem; 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+    border-bottom: 2px solid #f8fafc; 
+}
+
+.modern-table td { 
+    padding: 20px 15px; 
+    border-bottom: 1px solid #f8fafc; 
+    vertical-align: middle; 
+}
+
+.modern-table tr:last-child td {
+    border-bottom: none;
+}
+
+
+.doc-info { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+}
+
+
+
+.service-tag { 
+    background: #f0fdfa; 
+    color: #0d9488; 
+    padding: 6px 12px; 
+    border-radius: 8px; 
+    font-size: 0.85rem; 
+    font-weight: 600;
+    border: 1px solid #ccfbf1;
+}
+
+.date-box strong { 
+    display: block; 
+    color: var(--p-text); 
+    font-size: 0.95rem; 
+}
+
+.date-box small { 
+    color: var(--p-muted); 
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 2px;
+}
+
+.status-pill { 
+    padding: 6px 14px; 
+    border-radius: 50px; 
+    font-size: 0.8rem; 
+    font-weight: 700; 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 6px; 
+}
+
+.status-confirmed { 
+    background: #dcfce7; 
+    color: #15803d; 
+}
+
+.status-pending { 
+    background: #fff7ed; 
+    color: #9a3412; 
+}
+
+.status-done { 
+    background: #bbe1fa; 
+    color: #0369a1; 
+}
+
+/* --- Empty State --- */
+.empty-state-card { 
+    text-align: center; 
+    padding: 60px 20px; 
+}
+
+.empty-icon { 
+    font-size: 4rem; 
+    color: #e2e8f0; 
+    margin-bottom: 20px; 
+}
+
+.empty-state-card h4 { 
+    font-size: 1.5rem; 
+    margin-bottom: 10px; 
+    font-weight: 800;
+}
+
+.empty-state-card p { 
+    color: var(--p-muted); 
+    margin-bottom: 25px; 
+}
+
+@media (max-width: 992px) {
+    .welcome-card {
+        padding: 40px;
+    }
+    .welcome-img img {
+        width: 250px;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .welcome-card { 
+        flex-direction: column; 
+        text-align: center; 
+        padding: 40px 20px; 
+    }
+    
+    .welcome-img { 
+        display: none; 
+    }
+    
+    .welcome-text p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    
+    .modern-table thead { 
+        display: none; 
+    }
+    
+    .modern-table td { 
+        display: block; 
+        text-align: right; 
+        border: none; 
+        padding: 10px 15px; 
+    }
+    
+    .modern-table td::before { 
+        content: attr(data-label); 
+        float: left; 
+        font-weight: 700; 
+        color: var(--p-muted); 
+    }
+    
+    .modern-table tr { 
+        display: block; 
+        border-bottom: 2px solid #f1f5f9; 
+        padding: 20px 0; 
+    }
+    
+    .doc-info {
+        justify-content: flex-end;
+    }
+}
+
+
+@media (max-width: 991px) {
+    
+    .welcome-card {
+        padding: 40px;
+        align-items: center; 
+    }
+    
+    .welcome-text h1 {
+        font-size: 1.8rem; 
+    }
+    
+    .welcome-img img {
+        width: 200px; 
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    
+    .welcome-card { 
+        flex-direction: column-reverse; 
+        text-align: center; 
+        padding: 30px 20px; 
+        gap: 20px;
+    }
+    
+    .welcome-img { 
+        display: block; 
+        margin-bottom: 10px;
+    }
+
+    .welcome-img img {
+        width: 120px; 
+        height: auto;
+        transform: rotate(-5deg); 
+    }
+    
+    .welcome-text h1 {
+        font-size: 1.6rem; 
+    }
+    
+    .welcome-text p {
+        font-size: 1rem;
+        margin: 0 auto 20px auto;
+    }
+
+    .btn-new {
+        width: 100%; 
+        justify-content: center;
+    }
+
+    
+
+    
+    .section-header {
+        display: flex;
+        flex-direction: row;        
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+        width: 100%;
+    }
+
+    .section-header h3 {
+        font-size: 1.2rem;          
+        margin-left: -15px;
+        white-space: nowrap;        
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    
+    .section-header h3 i {
+        font-size: 1rem;
+    }
+
+    /* Le petit bouton " Soins" */
+    .count-badge {
+        font-size: 0.75rem;         
+        margin-left: 5px;
+        padding: 6px 12px;          
+        border-radius: 20px;        
+        white-space: nowrap;        
+        flex-shrink: 0;             
+        background-color: #e0f2fe; 
+        color: #0284c7;             
+        font-weight: 800;
+        box-shadow: none;           
+    }
+    .modern-table, .modern-table thead, .modern-table tbody, .modern-table th, .modern-table td, .modern-table tr { 
+        display: block; 
+    }
+    
+    .modern-table thead tr { 
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+    
+    .modern-table tr { 
+        background: #f8fafc; 
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        margin-bottom: 20px; 
+        padding: 15px;
+    }
+    
+    .modern-table td { 
+        border: none;
+        position: relative;
+        padding-left: 0; 
+        padding: 10px 0;
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;
+        text-align: right;
+    }
+    
+    
+    .modern-table td::before { 
+        content: attr(data-label); 
+        font-weight: 700;
+        color: var(--p-muted);
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        text-align: left;
+    }
+
+    .doc-info { 
+        justify-content: flex-end; 
+    }
+    
+    .modern-table td:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+    }
+
+
+    .history-section {
+        padding: 20px !important; 
+        background: transparent !important; 
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    
+    .empty-state-card {
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 40px 20px; 
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        border: 1px solid #eef2f6;
+        margin-top: 10px;
+    }
+
+    
+    .empty-icon {
+        width: 80px;
+        height: 80px;
+        background: #f1f5f9; 
+        color: #94a3b8;      
+        border-radius: 50%;  
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px auto; 
+        font-size: 2rem;
+    }
+
+    
+    .empty-state-card h4 {
+        font-size: 1.4rem;
+        color: #1e293b;
+        margin-bottom: 10px;
+        font-weight: 800;
+    }
+
+    .empty-state-card p {
+        font-size: 0.95rem;
+        color: #64748b;
+        line-height: 1.6;
+        margin-bottom: 30px;
+        max-width: 280px; 
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .empty-state-card .btn-primary {
+        display: block;
+        width: 100%;       
+        padding: 15px;     
+        font-size: 1rem;
+        background: #0056b3;
+        color: white;
+        border-radius: 12px;
+        font-weight: 700;
+        box-shadow: 0 4px 15px rgba(0, 86, 179, 0.2);
+    }
+
+    .section-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between; 
+        margin-bottom: 20px;
+        padding: 0 5px;
+    }
+
+    .section-header h3 {
+        font-size: 1.2rem;
+        margin: 0;
+    }
+
+    
+    .count-badge {
+        background: #e0f2fe;
+        color: #0284c7;
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        white-space: nowrap;
+    }
+}
