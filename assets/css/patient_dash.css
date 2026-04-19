@@ -545,3 +545,59 @@ body {
         white-space: nowrap;
     }
 }
+.btn-action {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.actions-container {
+    display: flex;
+    gap: 8px;
+    flex-wrap: nowrap; 
+    margin-left: 4px;
+}
+
+.actions-container form {
+    margin: 0;
+}
+
+
+.btn-action {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+}
+
+.btn-edit {
+    background-color: #fbc531;
+    color: white;
+}
+
+.btn-edit:hover {
+    background-color: #e1b12c;
+}
+
+.btn-cancel {
+    background-color: #e84118;
+    color: white;
+    padding: 10px 15px;
+    
+}
+
+.btn-cancel:hover {
+    background-color: #c23616;
+}
+
+.locked-text {
+    color: #95a5a6;
+    font-size: 13px;
+    font-style: italic;
+}

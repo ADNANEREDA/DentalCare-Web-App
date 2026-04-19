@@ -7,7 +7,7 @@ if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
     exit();
 }
 
-// 1. FORCE LE FUSEAU HORAIRE pour que PHP et SQL soient d'accord
+
 
 date_default_timezone_set('Africa/Casablanca'); 
 
@@ -26,9 +26,8 @@ try {
                                    JOIN services s ON a.service = s.title 
                                    WHERE a.status = 'Confirmé'")->fetchColumn() ?: 0;
 
-    // 3. SOLUTION REVENUS RÉELS (MOIS) : Calculé sur 'Terminé' + Mois Actuel
-    // 3. REVENUS RÉELS (MOIS) : Correction pour accepter tous les services
-// TEST : Somme de TOUS les terminés sans limite de date
+    
+    
 $revenueRealMonth = $pdo->query("SELECT SUM(s.price) 
                                  FROM appointments a 
                                  JOIN services s ON TRIM(LOWER(a.service)) = TRIM(LOWER(s.title)) 

@@ -42,7 +42,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
             $_SESSION['user_id'] = $pdo->lastInsertId();
             $_SESSION['role'] = 'patient';
-            $_SESSION['name'] = $name;
+            $_SESSION['name'] = $name; 
 
             
             if(function_exists('addActivity')) {

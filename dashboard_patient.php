@@ -67,6 +67,7 @@ try {
                                 <th>Type de soin</th>
                                 <th>Date & Heure</th>
                                 <th>Statut</th>
+                                <th>Actions</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -114,6 +115,31 @@ try {
                                         <i class="fas <?php echo $icon; ?>"></i> <?php echo $row['status']; ?>
                                     </span>
                                 </td>
+
+                                <td data-label="Actions">
+                                <?php if(strtolower($row['status']) == 'en attente'): ?>
+                              <div class="actions-container">
+                            <a href="edit_appointment.php?id=<?php echo $row['id']; ?>"class="btn-action btn-edit">
+                           <i class="fas fa-edit"></i> Modifier </a>
+        
+        <form action="actions/cancel_rdv.php" method="POST"
+              onsubmit="return confirm('Êtes-vous sûr de vouloir annuler ce rendez-vous ?');"
+              style="margin: 0;">
+              
+            <input type="hidden" name="rdv_id" value="<?php echo $row['id']; ?>">
+            
+            <button type="submit" class="btn-action btn-cancel">
+                <i class="fas fa-times"></i> Annuler
+            </button>
+        </form>
+
+    </div>
+  <?php else: ?>
+    <span class="locked-text">
+        <i class="fas fa-lock"></i> Verrouillé
+    </span>
+ <?php endif; ?>
+</td>
                             </tr>
                             <?php endforeach; ?>
                         </tbody>

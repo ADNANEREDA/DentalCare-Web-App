@@ -13,6 +13,8 @@ if (session_status() === PHP_SESSION_NONE) {
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/@sweetalert2/theme-dark@4/dark.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 <body>
 
@@ -44,9 +46,9 @@ if (session_status() === PHP_SESSION_NONE) {
                     </div>
                 <?php else: ?>
                     <div class="menu-guest-info">
-                        <i class="fas fa-tooth menu-big-icon"></i>
+                        <img src="assets/img/favicon.png" alt="Logo DentalCare" class="menu-big-icon" style="width: 100px; height: 100px; object-fit: contain; display: block; margin: 0 auto -25px auto;">
                         <h3>Bienvenue !</h3>
-                        <span>Dental Care Cabinet</span>
+                        <span>DentalCare Center</span>
                     </div>
                 <?php endif; ?>
             </div>
