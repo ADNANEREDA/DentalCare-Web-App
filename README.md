@@ -23,4 +23,4 @@ L’application a été conçue pour offrir une expérience optimale sur mobile 
 ###  Dernières mises à jour
 - **Gestion des rendez-vous :** Possibilité pour le patient de modifier ou d'annuler ses rendez-vous en attente.
 - **UX Améliorée :** Intégration de SweetAlert2 pour des notifications et des confirmations modernes.
-- **Sécurité :** Vérification systématique de la propriété des données (User-Bound CRUD).
+
