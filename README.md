@@ -20,3 +20,7 @@ DentalCare est une application web moderne et responsive conçue pour la gestion
 ## Design responsive
 
 L’application a été conçue pour offrir une expérience optimale sur mobile : boutons adaptés au tactile, cartes responsives et menu latéral fluide.
+###  Dernières mises à jour
+- **Gestion des rendez-vous :** Possibilité pour le patient de modifier ou d'annuler ses rendez-vous en attente.
+- **UX Améliorée :** Intégration de SweetAlert2 pour des notifications et des confirmations modernes.
+- **Sécurité :** Vérification systématique de la propriété des données (User-Bound CRUD).
